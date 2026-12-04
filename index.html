@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Archive · 记忆档案馆</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#080d1c">
+</head>
+<body>
+
+  <!-- 登录界面 -->
+  <section id="login-screen" class="login-screen">
+    <div class="stars" id="stars"></div>
+
+    <div class="login-content">
+      <p class="eyebrow">PERSONAL MEMORY COLLECTION</p>
+      <h1>Memory Archive</h1>
+      <p class="subtitle">每一段记忆，都值得被珍藏。</p>
+
+      <form id="login-form" class="login-box">
+        <label for="password">访问档案馆</label>
+        <input
+          id="password"
+          type="password"
+          placeholder="请输入访问密码"
+          required
+        >
+        <button type="submit">进入档案馆</button>
+        <p id="login-error" class="error"></p>
+      </form>
+
+      <p class="copyright">A PRIVATE WORLD OF MEMORIES</p>
+    </div>
+  </section>
+
+  <!-- 档案馆主体 -->
+  <main id="archive-screen" class="archive-screen hidden">
+
+    <header class="topbar">
+      <div class="brand">MEMORY ARCHIVE</div>
+      <div class="top-actions">
+        <span id="current-room">主大厅</span>
+        <button id="logout-btn" class="small-btn">退出</button>
+      </div>
+    </header>
+
+    <section class="welcome">
+      <p class="eyebrow">WELCOME TO YOUR PRIVATE WORLD</p>
+      <h2>记忆，永不褪色。</h2>
+      <p>欢迎来到属于你的记忆档案馆。</p>
+    </section>
+
+    <!-- 展厅导航 -->
+    <nav class="room-nav" id="room-nav">
+      <button data-target="hall" class="active">主大厅</button>
+      <button data-target="photos">照片长廊</button>
+      <button data-target="videos">影像馆</button>
+      <button data-target="timeline">时光长廊</button>
+      <button data-target="stories">故事馆</button>
+      <button data-target="treasures">珍藏室</button>
+      <button data-target="private">隐秘空间</button>
+    </nav>
+
+    <!-- 展厅区域 -->
+    <div class="room-track" id="room-track">
+
+      <!-- 主大厅 -->
+      <section class="room" id="hall">
+        <div class="room-heading">
+          <p class="eyebrow">THE GRAND HALL</p>
+          <h2>档案馆大厅</h2>
+          <p>选择一个展厅，开始探索。</p>
+        </div>
+
+        <div class="room-grid">
+
+          <article class="room-card" data-target="photos">
+            <div class="card-art art-1">01</div>
+            <h3>照片长廊</h3>
+            <p>收藏每一个值得记住的瞬间。</p>
+          </article>
+
+          <article class="room-card" data-target="videos">
+            <div class="card-art art-2">02</div>
+            <h3>影像馆</h3>
+            <p>让那些画面再次播放。</p>
+          </article>
+
+          <article class="room-card" data-target="timeline">
+            <div class="card-art art-3">03</div>
+            <h3>时光长廊</h3>
+            <p>沿着时间寻找过去。</p>
+          </article>
+
+          <article class="room-card" data-target="stories">
+            <div class="card-art art-4">04</div>
+            <h3>故事馆</h3>
+            <p>保存那些没有说完的话。</p>
+          </article>
+
+          <article class="room-card" data-target="treasures">
+            <div class="card-art art-5">05</div>
+            <h3>珍藏室</h3>
+            <p>那些最值得珍藏的记忆。</p>
+          </article>
+
+          <article class="room-card" data-target="private">
+            <div class="card-art art-6">06</div>
+            <h3>隐秘空间</h3>
+            <p>只属于自己的小小世界。</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 照片长廊 -->
+      <section class="room" id="photos">
+
+        <div class="room-heading">
+          <p class="eyebrow">PHOTO GALLERY</p>
+          <h2>照片长廊</h2>
+          <p>每张照片，都是一个值得珍藏的故事。</p>
+        </div>
+
+        <div class="media-grid">
+
+          <article class="media-card">
+            <img
+              src="assets/photos/photo-01.jpg"
+              alt="回忆照片一"
+              class="gallery-photo"
+            >
+            <h3>珍藏瞬间 · 01</h3>
+            <p>一段值得记住的回忆。</p>
+          </article>
+
+          <article class="media-card">
+            <img
+              src="assets/photos/photo-02.jpg"
+              alt="回忆照片二"
+              class="gallery-photo"
+            >
+            <h3>珍藏瞬间 · 02</h3>
+            <p>那些美好的时光。</p>
+          </article>
+
+          <article class="media-card">
+            <img
+              src="assets/photos/photo-03.jpg"
+              alt="回忆照片三"
+              class="gallery-photo"
+            >
+            <h3>珍藏瞬间 · 03</h3>
+            <p>值得再次回味的画面。</p>
+          </article>
+
+          <article class="media-card">
+            <img
+              src="assets/photos/photo-04.jpg"
+              alt="回忆照片四"
+              class="gallery-photo"
+            >
+            <h3>珍藏瞬间 · 04</h3>
+            <p>把记忆永远留在这里。</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 影像馆 -->
+      <section class="room" id="videos">
+        <div class="room-heading">
+          <p class="eyebrow">VIDEO ARCHIVE</p>
+          <h2>影像馆</h2>
+          <p>让珍贵的画面重新流动。</p>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">▶</div>
+          <h3>等待添加第一段影像</h3>
+          <p>后续将在这里展示本地视频。</p>
+        </div>
+      </section>
+
+      <!-- 时光长廊 -->
+      <section class="room" id="timeline">
+        <div class="room-heading">
+          <p class="eyebrow">TIMELINE</p>
+          <h2>时光长廊</h2>
+          <p>沿着时间，重新走过那些日子。</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>2026</span>
+          <div>
+            <h3>新的记忆正在建立</h3>
+            <p>这里将保存未来的重要时刻。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 故事馆 -->
+      <section class="room" id="stories">
+        <div class="room-heading">
+          <p class="eyebrow">STORY LIBRARY</p>
+          <h2>故事馆</h2>
+          <p>文字也能保存时光。</p>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">✉</div>
+          <h3>等待收藏第一个故事</h3>
+          <p>日记、信件、文字记录都可以放在这里。</p>
+        </div>
+      </section>
+
+      <!-- 珍藏室 -->
+      <section class="room" id="treasures">
+        <div class="room-heading">
+          <p class="eyebrow">SPECIAL COLLECTION</p>
+          <h2>珍藏室</h2>
+          <p>把最重要的东西留在这里。</p>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">✧</div>
+          <h3>等待收藏特别的记忆</h3>
+          <p>以后可以放入纪念日和精选内容。</p>
+        </div>
+      </section>
+
+      <!-- 隐秘空间 -->
+      <section class="room" id="private">
+        <div class="room-heading">
+          <p class="eyebrow">PRIVATE COLLECTION</p>
+          <h2>隐秘空间</h2>
+          <p>一个安静的私人角落。</p>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">◇</div>
+          <h3>私密档案区域</h3>
+          <p>真正的内容加密将在后续阶段实现。</p>
+        </div>
+      </section>
+
+    </div>
+
+    <footer class="footer">
+      MEMORY ARCHIVE · KEEP EVERY MOMENT
+    </footer>
+
+  </main>
+
+  <!-- 照片全屏浏览器 -->
+  <div class="lightbox hidden" id="lightbox">
+
+    <button
+      class="lightbox-close"
+      id="lightbox-close"
+      aria-label="关闭照片"
+    >×</button>
+
+    <button
+      class="lightbox-prev"
+      id="lightbox-prev"
+      aria-label="上一张"
+    >‹</button>
+
+    <div class="lightbox-content">
+
+      <img
+        id="lightbox-image"
+        src=""
+        alt="回忆照片"
+      >
+
+      <div class="lightbox-caption">
+        <h2 id="lightbox-title"></h2>
+        <p id="lightbox-description"></p>
+        <span id="lightbox-counter"></span>
+      </div>
+
+    </div>
+
+    <button
+      class="lightbox-next"
+      id="lightbox-next"
+      aria-label="下一张"
+    >›</button>
+
+  </div>
+
+  <!-- 必须在所有 HTML 元素之后加载 JS -->
+  <script src="app.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./service-worker.js")
+        .then(() => console.log("离线缓存已启用"))
+        .catch(error => console.error("离线缓存注册失败：", error));
+    });
+  }
+</script>
+
+</body>
+</html>

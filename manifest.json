@@ -1,0 +1,13 @@
+
+{
+  "name": "Memory Archive · 记忆档案馆",
+  "short_name": "记忆档案馆",
+  "description": "属于自己的私人记忆档案馆",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080d1c",
+  "theme_color": "#080d1c",
+  "lang": "zh-CN"
+}
